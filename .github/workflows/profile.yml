@@ -1,0 +1,44 @@
+name: Refresh profile contributions
+
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile.yml'
+      - 'scripts/**'
+      - 'README.md'
+      - 'Contributions.md'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-contributions
+  cancel-in-progress: false
+
+jobs:
+  update:
+    if: github.repository == 'HaoJiu0726/HaoJiu0726' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          ref: main
+      - name: Test counters
+        run: node --test scripts/profile.test.mjs
+      - name: Read public GitHub activity
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/profile.mjs
+      - name: Publish changed figures
+        run: |
+          git add -- README.md Contributions.md
+          git diff --cached --quiet && exit 0
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Refresh public contributions'
+          git push origin HEAD:main

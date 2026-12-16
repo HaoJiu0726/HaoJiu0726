@@ -1,19 +1,42 @@
-<p align="center"><img src="./assets/haojiu.webp" width="265" alt="HaoJiu"><br>华东师范大学 · 软件工程</p>
+<p><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/tianmu-night.png">
+  <img src="./assets/tianmu.png" width="100%" alt="HaoJiu · 天目山下看书的猫">
+</picture></p>
 
-<p align="center"><a href="https://github.com/Redmoon-2333/GeoVoya"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/app-geo-compact-dark.webp"><source media="(max-width: 620px)" srcset="./assets/app-geo-compact.webp"><source media="(prefers-color-scheme: dark)" srcset="./assets/app-geo-dark.webp"><img src="./assets/app-geo.webp" alt="GeoVoya" width="18.5%"></picture></a><a href="./LifeOS.md"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/app-life-compact-dark.webp"><source media="(max-width: 620px)" srcset="./assets/app-life-compact.webp"><source media="(prefers-color-scheme: dark)" srcset="./assets/app-life-dark.webp"><img src="./assets/app-life.webp" alt="LifeOS" width="18.5%"></picture></a><a href="https://github.com/Boyuan-IT-Club/Meowpick-Frontend"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/app-meow-compact-dark.webp"><source media="(max-width: 620px)" srcset="./assets/app-meow-compact.webp"><source media="(prefers-color-scheme: dark)" srcset="./assets/app-meow-dark.webp"><img src="./assets/app-meow.webp" alt="花狮选课猫" width="18.5%"></picture></a><a href="https://courses.myecnu.org/"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/app-courses-compact-dark.webp"><source media="(max-width: 620px)" srcset="./assets/app-courses-compact.webp"><source media="(prefers-color-scheme: dark)" srcset="./assets/app-courses-dark.webp"><img src="./assets/app-courses.webp" alt="ECNU · 课栈" width="18.5%"></picture></a><a href="https://github.com/Redmoon-2333/MindFlow"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/app-mind-compact-dark.webp"><source media="(max-width: 620px)" srcset="./assets/app-mind-compact.webp"><source media="(prefers-color-scheme: dark)" srcset="./assets/app-mind-dark.webp"><img src="./assets/app-mind.webp" alt="MindFlow" width="18.5%"></picture></a></p>
+我在华东师范大学读软件工程。平时和同学一起做选课工具，也整理往年的试卷和解答。
 
-<p align="center"><a href="./Contributions.md"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/overview-compact-dark.webp"><source media="(max-width: 620px)" srcset="./assets/overview-compact.webp"><source media="(prefers-color-scheme: dark)" srcset="./assets/overview-dark.webp"><img src="./assets/overview.webp" alt="截至 2026 年 12 月 16 日，公开主分支提交 116 次（选课猫 66、GeoVoya 48、MindFlow 2），已合并 PR 7 个（ECNU 课栈 3、YiSuHotel 4）。查看贡献记录。" width="100%"></picture></a></p>
+<p><a href="./Contributions.md"><img src="./assets/commit.svg" width="16" height="16" alt="贡献明细"></a> <strong><!-- commits -->135<!-- /commits --></strong> 次公开提交　<a href="./Contributions.md"><img src="./assets/merged.svg" width="16" height="16" alt="贡献明细"></a> <strong><!-- merged -->7<!-- /merged --></strong> 个已合并 PR</p>
 
-<p align="center"><a href="https://tianmu-field-vr.bubblytangerine16.chatgpt.site/"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/geo-compact-dark.webp"><source media="(max-width: 620px)" srcset="./assets/geo-compact.webp"><source media="(prefers-color-scheme: dark)" srcset="./assets/geo-dark.webp"><img src="./assets/geo.webp" alt="GeoVoya · 我开发了西天目山的林地样方调查和研学背包。打开独立的三维山行试玩。" width="100%"></picture></a></p>
+## 我参与的项目
 
-<p align="center"><a href="./LifeOS.md"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/life-compact-dark.webp"><source media="(max-width: 620px)" srcset="./assets/life-compact.webp"><source media="(prefers-color-scheme: dark)" srcset="./assets/life-dark.webp"><img src="./assets/life.webp" alt="LifeOS · Web 和 Android 双端的课表、待办和日记。阅读课表自动勾选的设计笔记。" width="100%"></picture></a></p>
+<p>
+  <a href="https://github.com/Redmoon-2333/GeoVoya"><img align="left" width="44" src="./assets/geovoya.png" alt="GeoVoya 仓库"></a>
+  <strong>GeoVoya</strong>　<a href="https://tianmu-field-vr.bubblytangerine16.chatgpt.site/">三维试玩</a> · <a href="https://github.com/Redmoon-2333/GeoVoya/commits/main/?author=HaoJiu0726"><!-- geo -->48<!-- /geo --> 次提交</a><br>
+  在西天目山划样方、数树，随时能从研学背包里翻到植物图鉴。
+</p>
 
-<p align="center"><a href="https://github.com/Boyuan-IT-Club/Meowpick-Frontend/commits/main/?author=HaoJiu0726"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/meow-compact-dark.webp"><source media="(max-width: 620px)" srcset="./assets/meow-compact.webp"><source media="(prefers-color-scheme: dark)" srcset="./assets/meow-dark.webp"><img src="./assets/meow.webp" alt="花狮选课猫 · 我开发了课程提案和筛选，支持驳回后重提，并改版了个人页。查看前端提交。" width="100%"></picture></a></p>
+<p>
+  <a href="./LifeOS.md"><img align="left" width="44" src="./assets/lifeos.png" alt="LifeOS 设计笔记"></a>
+  <strong>LifeOS</strong>　<a href="./LifeOS.md">课表设计笔记</a><br>
+  课表、待办和日记跨端同步。下课自动打勾，作业留在待办。
+</p>
 
-<p align="center"><a href="https://courses.myecnu.org/docs/undergraduate/物理学系/大学物理C/2026-2027学年上学期期中"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/courses-compact-dark.webp"><source media="(max-width: 620px)" srcset="./assets/courses-compact.webp"><source media="(prefers-color-scheme: dark)" srcset="./assets/courses-dark.webp"><img src="./assets/courses.webp" alt="ECNU · 课栈 · 整理了三份期中卷，独立推导物理参考解答、重绘 9 幅题图。打开在线试卷。" width="100%"></picture></a></p>
+<p>
+  <a href="https://github.com/Boyuan-IT-Club/Meowpick-Frontend"><img align="left" width="44" src="./assets/meowpick.png" alt="选课猫前端仓库"></a>
+  <strong>花狮选课猫</strong>　<a href="https://github.com/Boyuan-IT-Club/Meowpick-Frontend/commits/main/?author=HaoJiu0726"><!-- meow -->66<!-- /meow --> 次前端提交</a><br>
+  负责课程提案和个人页。提案被驳回后，可以直接修改原稿再提交。
+</p>
 
-<p align="center"><a href="https://github.com/Redmoon-2333/MindFlow/commit/26d5f247f6caae173e47dc38cdad905bab9c62e9"><picture><source media="(max-width: 620px) and (prefers-color-scheme: dark)" srcset="./assets/mind-compact-dark.webp"><source media="(max-width: 620px)" srcset="./assets/mind-compact.webp"><source media="(prefers-color-scheme: dark)" srcset="./assets/mind-dark.webp"><img src="./assets/mind.webp" alt="MindFlow · 我改版了专注助手的工作区，新增四套主题，修复 AI 对话切换问题并补充测试。查看代码。" width="100%"></picture></a></p>
+<p>
+  <a href="https://courses.myecnu.org/"><img align="left" width="44" src="./assets/courses.png" alt="ECNU 课栈网站"></a>
+  <strong>ECNU 课栈</strong>　<a href="https://courses.myecnu.org/docs/undergraduate/物理学系/大学物理C/2026-2027学年上学期期中">物理自测</a> · <a href="https://github.com/BetterECNU/SharedCourses/pulls?q=is%3Apr+is%3Amerged+author%3AHaoJiu0726"><!-- courses -->3<!-- /courses --> 个 PR</a><br>
+  整理了三份期中卷，独立推导物理参考解答，重绘 9 幅题图。
+</p>
 
-<p align="center"><a href="./Contributions.md">贡献记录</a>　·　<a href="https://github.com/HaoJiu0726/TabPet-Releases/releases/latest">TabPet 桌宠</a>　·　<a href="https://github.com/yigu9181/YiSuHotel/pulls?q=is%3Apr+is%3Amerged+author%3AHaoJiu0726">YiSuHotel</a></p>
+<p>
+  <a href="https://github.com/Redmoon-2333/MindFlow"><img align="left" width="44" src="./assets/mindflow.png" alt="MindFlow 仓库"></a>
+  <strong>MindFlow</strong>　<a href="https://github.com/Redmoon-2333/MindFlow/commits/main/?author=HaoJiu0726"><!-- mind -->2<!-- /mind --> 次提交</a><br>
+  重做工作区，新增四套主题，修复切换页面后回复消失的问题。
+</p>
 
-<p align="center"><sub>图中统计仅含所列项目 · 2026 年 12 月 16 日</sub></p>
+[TabPet 桌宠](https://github.com/HaoJiu0726/TabPet-Releases/releases/latest)　·　[YiSuHotel](https://github.com/yigu9181/YiSuHotel/pulls?q=is%3Apr+is%3Amerged+author%3AHaoJiu0726)　·　[全部贡献记录](./Contributions.md)

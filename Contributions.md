@@ -7,7 +7,7 @@
 
 我发起的 PR 中有 [7 个已合并](https://github.com/search?q=author%3AHaoJiu0726%20is%3Apublic%20-repo%3AHaoJiu0726%2FHaoJiu0726%20is%3Apr%20is%3Amerged&type=pullrequests)。其中 ECNU 课栈 3 个，YiSuHotel 4 个。
 
-<sub>每小时核对 GitHub 公开记录，不含主页仓库。提交包含合并提交，与 PR 分开计数。</sub>
+<sub>每小时核对 GitHub 公开记录，不含主页仓库。提交包含合并提交，与 PR 分开计数。最近核对月份为 2026年12月。</sub>
 <!-- /summary -->
 
 ## GeoVoya · 天目寻境

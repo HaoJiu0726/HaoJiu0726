@@ -58,4 +58,4 @@
 
 ---
 
-<sub>主页插画取材于西天目山和选课猫。项目标志归各项目所有，LifeOS 的界面使用示例数据。</sub>
+<sub>页头取材于西天目山和选课猫。项目卡片使用了 <a href="https://github.com/Redmoon-2333/GeoVoya/blob/main/platform/tianmu-field-v2/docs/ASSETS.md">GeoVoya 的场景美术</a>和研学背包、选课猫的提案表单、我重绘的物理题图和 MindFlow 的主题设置界面。LifeOS 的课表使用示例数据。项目标志与素材归各自权利人所有。</sub>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="130" height="44" viewBox="0 0 130 44">
+  <title>ECNU 课栈 · 3 个已合并 PR</title>
+  <style>
+    svg { color: #344254 }
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; text-anchor: middle; fill: currentColor }
+    .face { fill: #f6f8fa; stroke: #d5dce4 }
+    .accent { color: #3055a7 } .counter { fill: #e9f0ff }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #dce4ee }
+      .face { fill: #181f29; stroke: #343d49 }
+      .accent { color: #adcaff } .counter { fill: #192c4e }
+    }
+  </style>
+  <rect class="face" x=".5" y="6.5" width="129" height="37" rx="11"/>
+  <g transform="translate(11 16.5) scale(.7083)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="6" cy="4.5" r="2.5"/><circle cx="6" cy="19.5" r="2.5"/><circle cx="18.5" cy="15" r="2.5"/><path d="M6 7v10M6 7q2 8 10 8"/></g>
+  <text x="61.5" y="30" font-size="13" font-weight="600">已合并 PR</text>
+  <rect class="counter" x="94" y="15" width="28" height="20" rx="10"/>
+  <text class="accent" x="108" y="29.5" font-size="12" font-weight="700">3</text>
+</svg>

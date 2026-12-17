@@ -3,6 +3,7 @@ import { readFileSync, writeFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import { fileURLToPath } from 'node:url'
 import { setTimeout as delay } from 'node:timers/promises'
+import { projectButtons } from './buttons.mjs'
 
 const account = 'HaoJiu0726'
 const profile = account + '/' + account
@@ -72,8 +73,12 @@ export function render(readme, details, counts, now) {
       || !commits || !merged || geo + meow + mind > commits || courses + hotel > merged) {
     throw Error('Inconsistent public totals')
   }
-  for (const key of ['commits', 'merged', 'geo', 'meow', 'mind', 'courses']) {
+  const { images, files } = projectButtons(counts)
+  for (const key of ['commits', 'merged']) {
     readme = replaceBlock(readme, key, String(counts[key]))
+  }
+  for (const key of ['geo', 'meow', 'mind', 'courses']) {
+    readme = replaceBlock(readme, key, images[key][1])
   }
   const month = new Intl.DateTimeFormat('zh-CN', {
     year: 'numeric', month: 'long', timeZone: 'Asia/Shanghai',
@@ -90,7 +95,7 @@ export function render(readme, details, counts, now) {
     '<sub>每小时核对 GitHub 公开记录，不含主页仓库。提交包含合并提交，与 PR 分开计数。最近核对月份为 ' + month + '。</sub>',
     '',
   ].join('\n')
-  return { readme, details: replaceBlock(details, 'summary', summary) }
+  return { readme, details: replaceBlock(details, 'summary', summary), files }
 }
 
 async function main() {
@@ -102,6 +107,9 @@ async function main() {
   console.log('Public activity', counts)
   if (result.readme !== before.readme) writeFileSync('README.md', result.readme)
   if (result.details !== before.details) writeFileSync('Contributions.md', result.details)
+  for (const [file, svg] of Object.entries(result.files)) {
+    if (read(file) !== svg) writeFileSync(file, svg)
+  }
 }
 
 if (resolve(process.argv[1]) === fileURLToPath(import.meta.url)) await main()

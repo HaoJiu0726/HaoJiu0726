@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="116" height="44" viewBox="0 0 116 44">
+  <title>LifeOS · 日程示例</title>
+  <style>
+    svg { color: #105693 }
+    text { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; text-anchor: middle; fill: currentColor }
+    .face { fill: #e4f3ff; stroke: #b3d8fb }
+    .accent { color: #105693 } .counter { fill: #e4f3ff }
+    @media (prefers-color-scheme: dark) {
+      svg { color: #9bd6ff }
+      .face { fill: #112f4c; stroke: #234c73 }
+      .accent { color: #9bd6ff } .counter { fill: #112f4c }
+    }
+  </style>
+  <rect class="face" x=".5" y="6.5" width="115" height="37" rx="11"/>
+  <g transform="translate(11 16.5) scale(.7083)" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 2v6m10-6v6M3 11h18M8 16l2.5 2L16 14"/></g>
+  <text x="59" y="30" font-size="13.5" font-weight="600">日程示例</text>
+  <path d="M94 29l8-8m-7 0h7v7" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

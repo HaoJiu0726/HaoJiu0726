@@ -29,8 +29,15 @@ test('fail closed for bad data or edited markers', () => {
 
 test('refresh both documents and keep the next run clean', () => {
   const result = render(readme, details, values, date)
-  for (const key of ['commits', 'merged', 'geo', 'meow', 'mind', 'courses']) {
+  for (const key of ['commits', 'merged']) {
     assert.ok(result.readme.includes('<!-- ' + key + ' -->' + values[key] + '<!-- /' + key + ' -->'))
+  }
+  for (const key of ['geo', 'meow', 'mind', 'courses']) {
+    const block = result.readme.split('<!-- ' + key + ' -->')[1].split('<!-- /' + key + ' -->')[0]
+    const file = 'assets/links/' + key + '-activity.svg'
+    assert.ok(block.includes('src="./' + file + '"'))
+    assert.ok(block.includes(' · ' + values[key] + ' '))
+    assert.ok(result.files[file].includes('>' + values[key] + '</text>'))
   }
   assert.match(result.details, /其他项目 24 次/)
   assert.match(result.details, /其他项目 3 个/)
@@ -39,4 +46,17 @@ test('refresh both documents and keep the next run clean', () => {
   const next = render(result.readme, result.details, {...values, merged: 13, commits: 148}, date)
   assert.match(next.details, /其他项目 25 次/)
   assert.match(next.details, /其他项目 4 个/)
+})
+
+test('project links stay intact when a count grows', () => {
+  const links = doc => [...doc.matchAll(/href="([^"]+)"/g)].map(m => m[1])
+  const original = render(readme, details, values, date)
+  assert.equal(Object.keys(original.files).length, 10)
+  for (const geo of [0, 99, 100, 1000]) {
+    const updated = render(readme, details, { ...values, commits: geo + 100, geo }, date)
+    assert.deepEqual(links(updated.readme), links(readme))
+    assert.ok(updated.readme.includes('alt="GeoVoya · ' + geo + ' 次提交"'))
+    assert.deepEqual(Object.keys(updated.files).filter(f => updated.files[f] !== original.files[f]), ['assets/links/geo-activity.svg'])
+    for (const file of Object.keys(updated.files)) assert.ok(updated.readme.includes('src="./' + file + '"'))
+  }
 })
